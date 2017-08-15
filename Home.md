@@ -43,3 +43,9 @@ public static void main(String[] args) {
  }
 } 
 ```
+
+## Sample projects that you can use as a reference
+
+Please send me a mail and i will forward you some of the projects that ive worked on.
+
+
