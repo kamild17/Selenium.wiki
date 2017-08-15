@@ -17,7 +17,8 @@ You can see that WebDriver acts just as a normal Java library does: it's entirel
 
 You're now ready to write some code. An easy way to get started is this example, which searches for the term "Cheese" on Google and then outputs the result page's title to the console. You'll start by using the HtmlUnitDriver. This is a pure Java driver that runs entirely in-memory. Because of this, you won't see a new browser window open.
 
-<package org.openqa.selenium.example;
+<
+package org.openqa.selenium.example;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
@@ -48,4 +49,5 @@ public static void main(String[] args) {
 
     driver.quit();
  }
-}>
+} 
+>
