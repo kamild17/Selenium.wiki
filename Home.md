@@ -49,3 +49,34 @@ public static void main(String[] args) {
 Please send me a mail and i will forward you some of the projects that i've worked on.
 
 
+##Mobile Automation
+
+![Chrome Mobile Example](https://hadoautomation.files.wordpress.com/2017/01/mobile_mode.gif?w=619&zoom=2)
+
+```
+public static void main(String[] args) {
+ 
+// DeviceName = "Google Nexus 5";
+// DeviceName = "Samsung Galaxy S4";
+// DeviceName = "Samsung Galaxy Note 3";
+// DeviceName = "Samsung Galaxy Note II";
+// DeviceName = "Apple iPhone 4";
+DeviceName = "Apple iPhone 5";
+// DeviceName = "Apple iPad 3 / 4";
+// String ChromeDriverPath = System.getProperty("user.dir") + "/lib/chromedriver.exe";
+// System.setProperty("webdriver.chrome.driver", ChromeDriverPath);
+ 
+Map<String, String> mobileEmulation = new HashMap<String, String>();
+mobileEmulation.put("deviceName", DeviceName);
+ 
+Map<String, Object> chromeOptions = new HashMap<String, Object>();
+chromeOptions.put("mobileEmulation", mobileEmulation);
+ 
+capabilities = DesiredCapabilities.chrome();
+capabilities.setCapability(ChromeOptions.CAPABILITY, chromeOptions);
+WebDriver driver = new ChromeDriver(capabilities);
+driver.manage().window().maximize();
+driver.navigate().to("http://www.google.com");
+ 
+}
+```
